@@ -1,0 +1,12 @@
+C:\Users\jason\dotnet_projects\crud_test\src\CrudTest.Application\bin\Release\net10.0\CrudTest.Application.deps.json
+C:\Users\jason\dotnet_projects\crud_test\src\CrudTest.Application\bin\Release\net10.0\CrudTest.Application.dll
+C:\Users\jason\dotnet_projects\crud_test\src\CrudTest.Application\bin\Release\net10.0\CrudTest.Application.pdb
+C:\Users\jason\dotnet_projects\crud_test\src\CrudTest.Application\obj\Release\net10.0\CrudTest.Application.csproj.AssemblyReference.cache
+C:\Users\jason\dotnet_projects\crud_test\src\CrudTest.Application\obj\Release\net10.0\CrudTest.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jason\dotnet_projects\crud_test\src\CrudTest.Application\obj\Release\net10.0\CrudTest.Application.AssemblyInfoInputs.cache
+C:\Users\jason\dotnet_projects\crud_test\src\CrudTest.Application\obj\Release\net10.0\CrudTest.Application.AssemblyInfo.cs
+C:\Users\jason\dotnet_projects\crud_test\src\CrudTest.Application\obj\Release\net10.0\CrudTest.Application.csproj.CoreCompileInputs.cache
+C:\Users\jason\dotnet_projects\crud_test\src\CrudTest.Application\obj\Release\net10.0\CrudTest.Application.dll
+C:\Users\jason\dotnet_projects\crud_test\src\CrudTest.Application\obj\Release\net10.0\refint\CrudTest.Application.dll
+C:\Users\jason\dotnet_projects\crud_test\src\CrudTest.Application\obj\Release\net10.0\CrudTest.Application.pdb
+C:\Users\jason\dotnet_projects\crud_test\src\CrudTest.Application\obj\Release\net10.0\ref\CrudTest.Application.dll

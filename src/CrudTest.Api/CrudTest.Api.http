@@ -1,0 +1,6 @@
+@CrudTest.Api_HostAddress = http://localhost:5116
+
+GET {{CrudTest.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

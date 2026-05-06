@@ -1,0 +1,148 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jason\\dotnet_projects\\crud_test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D805CF0-8FD7-D7F0-EC4B-3A21C9D29213}|src\\CrudTest.Api\\CrudTest.Api.csproj|c:\\users\\jason\\dotnet_projects\\crud_test\\src\\crudtest.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D805CF0-8FD7-D7F0-EC4B-3A21C9D29213}|src\\CrudTest.Api\\CrudTest.Api.csproj|solutionrelative:src\\crudtest.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D805CF0-8FD7-D7F0-EC4B-3A21C9D29213}|src\\CrudTest.Api\\CrudTest.Api.csproj|c:\\users\\jason\\dotnet_projects\\crud_test\\src\\crudtest.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D805CF0-8FD7-D7F0-EC4B-3A21C9D29213}|src\\CrudTest.Api\\CrudTest.Api.csproj|solutionrelative:src\\crudtest.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F0F5E8E-E807-CF30-E336-1FB85313A962}|src\\CrudTest.Infrastructure\\CrudTest.Infrastructure.csproj|c:\\users\\jason\\dotnet_projects\\crud_test\\src\\crudtest.infrastructure\\persistence\\catalogdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F0F5E8E-E807-CF30-E336-1FB85313A962}|src\\CrudTest.Infrastructure\\CrudTest.Infrastructure.csproj|solutionrelative:src\\crudtest.infrastructure\\persistence\\catalogdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D805CF0-8FD7-D7F0-EC4B-3A21C9D29213}|src\\CrudTest.Api\\CrudTest.Api.csproj|c:\\users\\jason\\dotnet_projects\\crud_test\\src\\crudtest.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1D805CF0-8FD7-D7F0-EC4B-3A21C9D29213}|src\\CrudTest.Api\\CrudTest.Api.csproj|solutionrelative:src\\crudtest.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D805CF0-8FD7-D7F0-EC4B-3A21C9D29213}|src\\CrudTest.Api\\CrudTest.Api.csproj|c:\\users\\jason\\dotnet_projects\\crud_test\\src\\crudtest.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1D805CF0-8FD7-D7F0-EC4B-3A21C9D29213}|src\\CrudTest.Api\\CrudTest.Api.csproj|solutionrelative:src\\crudtest.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D805CF0-8FD7-D7F0-EC4B-3A21C9D29213}|src\\CrudTest.Api\\CrudTest.Api.csproj|c:\\users\\jason\\dotnet_projects\\crud_test\\src\\crudtest.api\\crudtest.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1D805CF0-8FD7-D7F0-EC4B-3A21C9D29213}|src\\CrudTest.Api\\CrudTest.Api.csproj|solutionrelative:src\\crudtest.api\\crudtest.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:18:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\jason\\dotnet_projects\\crud_test\\src\\CrudTest.Api\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "src\\CrudTest.Api\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\jason\\dotnet_projects\\crud_test\\src\\CrudTest.Api\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "src\\CrudTest.Api\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T12:46:13.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CatalogDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\jason\\dotnet_projects\\crud_test\\src\\CrudTest.Infrastructure\\Persistence\\CatalogDbContext.cs",
+              "RelativeDocumentMoniker": "src\\CrudTest.Infrastructure\\Persistence\\CatalogDbContext.cs",
+              "ToolTip": "C:\\Users\\jason\\dotnet_projects\\crud_test\\src\\CrudTest.Infrastructure\\Persistence\\CatalogDbContext.cs",
+              "RelativeToolTip": "src\\CrudTest.Infrastructure\\Persistence\\CatalogDbContext.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T10:07:52.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\jason\\dotnet_projects\\crud_test\\src\\CrudTest.Api\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "src\\CrudTest.Api\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\jason\\dotnet_projects\\crud_test\\src\\CrudTest.Api\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "src\\CrudTest.Api\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T10:01:47.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\jason\\dotnet_projects\\crud_test\\src\\CrudTest.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\CrudTest.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\jason\\dotnet_projects\\crud_test\\src\\CrudTest.Api\\appsettings.json",
+              "RelativeToolTip": "src\\CrudTest.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-06T09:26:06.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\jason\\dotnet_projects\\crud_test\\src\\CrudTest.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\CrudTest.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\jason\\dotnet_projects\\crud_test\\src\\CrudTest.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\CrudTest.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-06T09:25:27.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CrudTest.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\jason\\dotnet_projects\\crud_test\\src\\CrudTest.Api\\CrudTest.Api.csproj",
+              "RelativeDocumentMoniker": "src\\CrudTest.Api\\CrudTest.Api.csproj",
+              "ToolTip": "C:\\Users\\jason\\dotnet_projects\\crud_test\\src\\CrudTest.Api\\CrudTest.Api.csproj",
+              "RelativeToolTip": "src\\CrudTest.Api\\CrudTest.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-06T09:25:20.376Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1936,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

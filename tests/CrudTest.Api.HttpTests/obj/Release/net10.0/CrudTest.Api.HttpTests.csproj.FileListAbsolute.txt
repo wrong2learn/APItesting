@@ -1,0 +1,8 @@
+C:\Users\jason\dotnet_projects\crud_test\tests\CrudTest.Api.HttpTests\bin\Release\net10.0\.msCoverageSourceRootsMapping_CrudTest.Api.HttpTests
+C:\Users\jason\dotnet_projects\crud_test\tests\CrudTest.Api.HttpTests\bin\Release\net10.0\CoverletSourceRootsMapping_CrudTest.Api.HttpTests
+C:\Users\jason\dotnet_projects\crud_test\tests\CrudTest.Api.HttpTests\obj\Release\net10.0\CrudTest.Api.HttpTests.csproj.AssemblyReference.cache
+C:\Users\jason\dotnet_projects\crud_test\tests\CrudTest.Api.HttpTests\obj\Release\net10.0\MvcTestingAppManifest.json
+C:\Users\jason\dotnet_projects\crud_test\tests\CrudTest.Api.HttpTests\obj\Release\net10.0\CrudTest.Api.HttpTests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jason\dotnet_projects\crud_test\tests\CrudTest.Api.HttpTests\obj\Release\net10.0\CrudTest.Api.HttpTests.AssemblyInfoInputs.cache
+C:\Users\jason\dotnet_projects\crud_test\tests\CrudTest.Api.HttpTests\obj\Release\net10.0\CrudTest.Api.HttpTests.AssemblyInfo.cs
+C:\Users\jason\dotnet_projects\crud_test\tests\CrudTest.Api.HttpTests\obj\Release\net10.0\CrudTest.Api.HttpTests.csproj.CoreCompileInputs.cache

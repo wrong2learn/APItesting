@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "2HawL95KdOI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\jason\\dotnet_projects\\APItesting\\src\\CrudTest.Application\\CrudTest.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\jason\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CrudTest.Api/CrudTest.Api.csproj" />
+    <Project Path="src/CrudTest.Application/CrudTest.Application.csproj" />
+    <Project Path="src/CrudTest.Infrastructure/CrudTest.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CrudTest.Api.HttpTests/CrudTest.Api.HttpTests.csproj" />
+    <Project Path="tests/CrudTest.Application.UnitTests/CrudTest.Application.UnitTests.csproj" />
+    <Project Path="tests/CrudTest.Infrastructure.IntegrationTests/CrudTest.Infrastructure.IntegrationTests.csproj" />
+  </Folder>
+</Solution>

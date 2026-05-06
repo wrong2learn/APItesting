@@ -1,0 +1,12 @@
+namespace CrudTest.Application.Models;
+
+public sealed class ProductDto
+{
+    public required int ProductId { get; init; }
+
+    public required string Name { get; init; }
+
+    public required decimal Price { get; init; }
+
+    public required string CategoryName { get; init; }
+}

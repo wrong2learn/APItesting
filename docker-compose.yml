@@ -1,0 +1,31 @@
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: crudtest-sql
+    environment:
+      ACCEPT_EULA: "Y"
+      SA_PASSWORD: "Your_strong_Password123"
+    ports:
+      - "1432:1433"
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - /opt/mssql-tools18/bin/sqlcmd -C -S localhost -U sa -P "Your_strong_Password123" -Q "SELECT 1" || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 20
+
+  sqlserver-init:
+    # Use the same server image so sqlcmd is guaranteed to be at /opt/mssql-tools18/bin/sqlcmd.
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: crudtest-sql-init
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+    volumes:
+      - ./docker/sql:/scripts:ro
+    entrypoint:
+      - /bin/sh
+      - -c
+      - /opt/mssql-tools18/bin/sqlcmd -C -S sqlserver -U sa -P "Your_strong_Password123" -d master -i /scripts/01-init.sql
+    restart: "no"
